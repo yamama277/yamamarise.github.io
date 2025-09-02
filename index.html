@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Yamama Rise — الخدمات الإلكترونية</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Tahoma", Arial, sans-serif;
+      line-height: 1.6;
+      background: #fff;
+      color: #333;
+    }
+    header {
+      background: linear-gradient(135deg,#ff85a1,#9b5de5);
+      color: #fff;
+      text-align: center;
+      padding: 80px 20px;
+      background-image: url('https://images.unsplash.com/photo-1522202195465-dc3c4c3d9d83?auto=format&fit=crop&w=1400&q=80');
+      background-size: cover;
+      background-position: center;
+      position: relative;
+    }
+    header::after {
+      content:"";
+      position:absolute;
+      inset:0;
+      background:linear-gradient(135deg,rgba(255,133,161,0.85),rgba(155,93,229,0.85));
+      z-index:0;
+    }
+    header .logo {
+      position:relative;
+      z-index:1;
+      margin:0 auto 20px;
+      width:260px;
+    }
+    header p {
+      position:relative;
+      z-index:1;
+      font-size:1.2rem;
+      margin:0;
+    }
+    .container {
+      max-width: 1000px;
+      margin: auto;
+      padding: 40px 20px;
+    }
+    h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      color: #9b5de5;
+      font-size: 1.8rem;
+    }
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit,minmax(240px,1fr));
+      gap: 25px;
+    }
+    .card {
+      background: #fff;
+      border-radius: 16px;
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0 4px 12px rgba(0,0,0,.08);
+      transition: .3s;
+    }
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 6px 16px rgba(0,0,0,.12);
+    }
+    .card h3 {
+      margin-top: 0;
+      color: #ff4f81;
+    }
+    .price {
+      margin-top: 10px;
+      color: #9b5de5;
+      font-weight: bold;
+      font-size: 1.1rem;
+    }
+    .contact {
+      margin-top: 50px;
+      text-align: center;
+    }
+    .cta {
+      display: inline-block;
+      margin-top: 15px;
+      background: linear-gradient(135deg,#ff85a1,#9b5de5);
+      color: #fff;
+      padding: 12px 28px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: .3s;
+    }
+    .cta:hover {opacity:.9}
+    footer {
+      background: #f9f9f9;
+      text-align: center;
+      padding: 25px;
+      font-size: .9rem;
+      color: #666;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <!-- شعار SVG متدرج -->
+  <svg class="logo" viewBox="0 0 400 100" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="grad" x1="0" x2="1" y1="0" y2="0">
+        <stop offset="0%" stop-color="#ff85a1"/>
+        <stop offset="100%" stop-color="#9b5de5"/>
+      </linearGradient>
+    </defs>
+    <text x="50%" y="65%" text-anchor="middle" font-family="Tahoma, Arial, sans-serif" font-size="42" font-weight="bold" fill="url(#grad)">
+      Yamama Rise
+    </text>
+  </svg>
+
+  <p>خدمات إلكترونية مبتكرة: تصميم مواقع، بناء شات بوت، ربط واتساب بالذكاء الاصطناعي، وبناء ملف تجاري على جوجل</p>
+</header>
+
+<main class="container">
+  <section>
+    <h2>خدماتي</h2>
+    <div class="services">
+      <div class="card">
+        <h3>تصميم موقع إلكتروني</h3>
+        <p>موقع حديث ومتجاوب يعكس هوية عملك بشكل احترافي.</p>
+        <p class="price">25$</p>
+      </div>
+      <div class="card">
+        <h3>بناء شات بوت ذكي</h3>
+        <p>روبوت محادثة لخدمة العملاء على مدار الساعة باستخدام الذكاء الاصطناعي.</p>
+        <p class="price">50$</p>
+      </div>
+      <div class="card">
+        <h3>ربط واتساب بالذكاء الاصطناعي</h3>
+        <p>خدمة ذكية للرد على العملاء عبر الواتساب بشكل تلقائي وفعّال.</p>
+        <p class="price">25$</p>
+      </div>
+      <div class="card">
+        <h3>بناء ملف تجاري على جوجل</h3>
+        <p>مساعدة في ظهور نشاطك التجاري على خرائط وبحث جوجل.</p>
+        <p class="price">مجاناً</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact">
+    <h2>تواصل معي</h2>
+    <p>📧 <a href="mailto:yamamarise@gmail.com">yamamarise@gmail.com</a></p>
+    <p>📱 <a href="tel:+963997497765">+963997497765</a></p>
+    <a href="https://wa.me/963997497765" target="_blank" class="cta">تواصل عبر واتساب</a>
+  </section>
+</main>
+
+<footer>
+  © 2025 Yamama Rise — كل الحقوق محفوظة
+</footer>
+
+</body>
+  </html>
